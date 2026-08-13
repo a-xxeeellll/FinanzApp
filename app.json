@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "FinanzApp",
+    "slug": "finanzapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1B2A4A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1B2A4A"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
